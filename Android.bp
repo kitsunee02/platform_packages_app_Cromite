@@ -1,0 +1,10 @@
+android_app_import {
+    name: "Cromite",
+    apk: "Cromite.apk",
+    presigned: true,
+    preprocessed: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    overrides: ["Browser2", "Jelly", "Browser"],
+}
